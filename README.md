@@ -1,8 +1,8 @@
 # One Percent, One Last Line
 
-![make.fun](https://img.shields.io/badge/make.fun-u--luna--dev--one--percent--one--last--line--5ede3de4-blue)
-![GitHub](https://img.shields.io/badge/GitHub-GBNK619%2Fone--percent--last--line--dec25-black)
-![License](https://img.shields.io/badge/license-MIT-green)
+[![make.fun · u-luna-dev-one-percent-one-last-line-5ede3de4](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/GBNK619/one-percent-last-line-dec25/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
+[![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/GBNK619/one-percent-last-line-dec25/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-one-percent-one-last-line-5ede3de4)
 
 A single dramatic, funny final line from a smartphone at 1% battery, written for the make.fun competition `u-luna-dev-one-percent-one-last-line-5ede3de4`.
 
