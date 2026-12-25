@@ -25,3 +25,9 @@ Character count: 113 (limit 159).
 ## Verification
 
 `main.ts` writes the line plus a newline to `/output/entry.txt`, creating the directory if needed, and logs the line and its character count.
+
+Validated locally before submission.
+
+## Revision note (25 Dec 2026)
+
+Revision pass kept the line byte-identical (113 chars, limit 159). `main.ts` now names the limit (`LIMIT = 159`), throws if the line exceeds it or contains a newline, and logs headroom (`113 / 159 (46 to spare)`). Verified with `node main.ts` before and after each edit; `/output/entry.txt` unchanged at 114 bytes including the trailing newline. No bundle, push, submit, or commit in this pass.
